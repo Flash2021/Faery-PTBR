@@ -1,0 +1,56 @@
+﻿FAERY: LEGENDS OF AVALON - TRADUÇÃO PT-BR v1.0
+==============================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/Faery-PTBR
+
+Jogo original: Faery: Legends of Avalon, da Spiders / Focus Home
+Interactive (versão Steam).
+
+O QUE É INSTALADO
+Textos em português: menus, opções, falas, escolhas das conversas,
+missões, diário (Caderno), Minha História, habilidades, itens, mapas,
+dicas das telas de carregamento e créditos. Quem joga com uma fada
+(personagem feminina) vê as falas no feminino.
+A tradução foi feita a partir do francês, o idioma original do jogo,
+com o inglês só como apoio.
+Imagens traduzidas: a tela "Carregando..." e as letras do cata-vento de
+Avalon (L S O N), com as letras do próprio jogo.
+
+O português entra no lugar do inglês: deixe o jogo em inglês na Steam
+(botão direito no jogo > Propriedades > Idioma).
+
+Continuam no original: o logotipo do jogo e os logotipos da abertura.
+
+CORREÇÃO DO TRAVAMENTO AO ABRIR
+O jogo original fecha sozinho ao abrir em processadores com 10 ou mais
+threads (o erro aparece como sendo do steam.dll). O instalador corrige
+isso trocando 1 byte do FaerySteam.exe, a mesma correção divulgada na
+comunidade da Steam. Em processadores com menos threads ela não muda
+nada. O executável original é guardado e volta na desinstalação.
+Se o jogo reclamar que falta o PhysXLoader.dll, o instalador copia as
+DLLs do PhysX da pasta da NVIDIA para a pasta do jogo (só se o PhysX
+estiver instalado; a Steam instala na primeira vez que o jogo abre).
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "FaerySteam.exe" (ou clique em Procurar e selecione o executável
+   na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. É preciso ter cerca de 650 MB livres
+no disco do jogo durante a instalação. Os seus jogos salvos não são
+tocados.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Faery - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos ("Verificar integridade dos arquivos"),
+a tradução e a correção do travamento saem: basta executar o instalador
+de novo. Se ele disser que um arquivo não é da versão esperada, o jogo
+recebeu uma atualização e a tradução precisa ser ajustada.
