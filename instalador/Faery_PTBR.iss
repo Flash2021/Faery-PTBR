@@ -81,7 +81,7 @@ const
 
   TEXTOS = 'packs\loc_eng.spk';
   TEXTOS_SHA = 'cd0a10608d6bca908ee3daeee3f6e9fd6d0b6b1c';
-  TEXTOS_SHA_PT = 'a2095b84dddc385664b9d73e350e3da87454ada5';
+  TEXTOS_SHA_PT = 'd5c719f48ee08990cd6b1ed6f55a650a8451408e';
   SPLASH_ENG = 'boot\datapc\textures\splash_loading_text_eng.pssg.gz';
   SPLASH_ENG_SHA = '37f99b9cee67745a336b506ee010efa1a822ad75';
   SPLASH_ENG_SHA_PT = '2735230ab14352da71678a77639310851a4e6e18';

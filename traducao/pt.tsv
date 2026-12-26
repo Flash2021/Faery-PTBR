@@ -171,7 +171,7 @@ COM_Amareta_137_f	Ha, ha, ha! Num posso dizer que cê tá errada, rato de rio! V
 COM_Amareta_139	Vamos | Sim, vamos procurar os moradores. Eles vão poder nos contar o que aconteceu aqui.
 COM_Amareta_14	Substituir #CHA_COM_SELIM | #CHA_COM_SELIM, vá me esperar perto do espelho.
 COM_Amareta_140	Analfabeta | O que você está dizendo é que não sabe ler? Pelo menos sabe escrever o seu nome?
-COM_Amareta_141	Num tô com vergonha. Nunca. Bom, não de uma coisa tão boba. Então, se cê quer saber o que tá escrito aí, é melhor pôr o seu troll pra queimar os miolos pela gente!
+COM_Amareta_141	Num tô com vergonha. Nunca. Bom, não de uma coisa tão idiota. Então, se cê quer saber o que tá escrito aí, é melhor pôr o seu troll pra queimar os miolos pela gente!
 COM_Amareta_142	Sei! Eu faço um X. Já dá pro gasto... Mas cê tem um belo troll de estimação aí, o sabichão que fala esquisito. Ele ia entender isso. Por que cê num vai buscar ele?
 COM_Amareta_144	Vamos | Você tem razão. Vamos buscar #CHA_COM_KORG.
 COM_Amareta_145	Ignorante | Para quem mora num navio, você não é muito bem informada, não é? É preciso mais do que um sabre para vencer caranguejos. O que resolve mesmo é a magia!
@@ -597,7 +597,7 @@ COM_Aziel_345	Baú | Temo que não consigamos levar tudo isso.
 COM_Aziel_346	Podemos mostrar só uma amostra e dizer onde encontrar o resto!
 COM_Aziel_347	Perfeito | Você tem razão. Algumas peças devem bastar para convencê-los de que o tesouro existe.
 COM_Aziel_348	Duvido | Não sei se vai bastar. Eles estão furiosos de verdade.
-COM_Aziel_349	Bobagem | Você acha mesmo que um punhado de bugigangas vai bastar para acalmar piratas loucos de raiva?
+COM_Aziel_349	Que idiotice | Você acha mesmo que um punhado de bugigangas vai bastar para acalmar piratas loucos de raiva?
 COM_Aziel_35	Combinado | Estou pronto, mas depois você vai me dizer quem é.
 COM_Aziel_350	Fico feliz que você tenha gostado da ideia, @player. Vamos procurar os piratas e acabar com esse motim agora mesmo.
 COM_Aziel_351	Se as amostras que escolhemos não bastarem, sempre podemos descer e pegar mais. Afinal, o tesouro está no navio. Não é longe.
@@ -607,8 +607,8 @@ COM_Aziel_353	Medrosa! | Nunca pensei que veria você em pânico por ter que ent
 COM_Aziel_353_f	Medroso! | Nunca pensei que veria você em pânico por ter que entrar numa caverna.
 COM_Aziel_354	Vamos embora | Eu também sinto alguma coisa poderosa lá dentro. Vamos descobrir mais antes de entrar.
 COM_Aziel_355	Por acaso eu disse que estava em pânico? Você sabe que eu nunca tenho medo de combate. Mas este lugar é protegido por feitiços antigos. Entrar sem descobrir mais seria imprudência.
-COM_Aziel_356	Que bobagem | Obrigado pelo elogio, é sempre um prazer ouvir isso. Vamos atrás de informações, se é isso que você quer mesmo.
-COM_Aziel_356_f	Que bobagem | Obrigada pelo elogio, é sempre um prazer ouvir isso. Vamos atrás de informações, se é isso que você quer mesmo.
+COM_Aziel_356	Idiota | Obrigado pelo elogio, é sempre um prazer ouvir isso. Vamos atrás de informações, se é isso que você quer mesmo.
+COM_Aziel_356_f	Idiota | Obrigada pelo elogio, é sempre um prazer ouvir isso. Vamos atrás de informações, se é isso que você quer mesmo.
 COM_Aziel_359	Certo | Você tem razão. O cheiro é mesmo insuportável. Dito isso...
 COM_Aziel_35_f	Combinado | Estou pronta, mas depois você vai me dizer quem é.
 COM_Aziel_36	Obrigada, você chegou bem na hora. Se você não estivesse aqui, não sei como esse combate teria terminado.
@@ -2832,7 +2832,7 @@ NPC_03_GUNNERGOBLIN_10	Estou indo | Vou buscá-las para você.
 NPC_03_GUNNERGOBLIN_12	Sem tempo. Ou então só um pouquinho. O que você quer comigo?
 NPC_03_GUNNERGOBLIN_14	Até logo | Vou visitar outra pessoa.
 NPC_03_GUNNERGOBLIN_15	Nada | Já estou indo.
-NPC_03_GUNNERGOBLIN_16	Pólvora e bala | Trouxe a pólvora e a bala de canhão, seu egoísta. Agora, derrube essa porta para mim.
+NPC_03_GUNNERGOBLIN_16	Pólvora e bala | Trouxe a pólvora e a bala de canhão, seu egoísta nojento. Agora, derrube essa porta para mim.
 NPC_03_GUNNERGOBLIN_17	Niiiiiii, está pronto! Cuidado, vai fazer bum!
 NPC_03_GUNNERGOBLIN_18	FOGO!!!
 NPC_03_GUNNERGOBLIN_1_f	Olá | Olá, fui enviada pelo rei #CHA_NPC_01_OBERON. Estou investigando o que está causando o desaparecimento da magia deste mundo.
@@ -4012,8 +4012,8 @@ NPC_04_POORVILLAGER5_142_f	Acalme-se! | Você podia ser um pouco mais gentil. Af
 NPC_04_POORVILLAGER5_143	E imagino que você espera que a gente ajude, é isso?
 NPC_04_POORVILLAGER5_144	Você é igualzinho aos de cima, sempre desdenhosos!
 NPC_04_POORVILLAGER5_144_f	Você é igualzinha aos de cima, sempre desdenhosos!
-NPC_04_POORVILLAGER5_145	Você não precisa me fazer de bobo! Você é o único estrangeiro aqui, e esse estrangeiro se chama @player! Se é para nos fazer de idiotas, podia ter ficado na cidade alta!
-NPC_04_POORVILLAGER5_145_f	Você não precisa me fazer de bobo! Você é a única estrangeira aqui, e essa estrangeira se chama @player! Se é para nos fazer de idiotas, podia ter ficado na cidade alta!
+NPC_04_POORVILLAGER5_145	Você não precisa me fazer de imbecil! Você é o único estrangeiro aqui, e esse estrangeiro se chama @player! Se é para nos fazer de idiotas, podia ter ficado na cidade alta!
+NPC_04_POORVILLAGER5_145_f	Você não precisa me fazer de imbecil! Você é a única estrangeira aqui, e essa estrangeira se chama @player! Se é para nos fazer de idiotas, podia ter ficado na cidade alta!
 NPC_04_POORVILLAGER5_146	Que chapéu ridículo! Vocês, estrangeiros, têm mesmo um gosto esquisito!
 NPC_04_POORVILLAGER5_147	Ora, essa é boa! O que é que tem o meu chapéu?
 NPC_04_POORVILLAGER5_148	É feio. Mas, enfim, não dá para esperar mais de alguém que anda por aí com heróis estrangeiros...

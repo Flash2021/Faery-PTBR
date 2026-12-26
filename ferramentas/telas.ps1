@@ -11,7 +11,7 @@ public static IntPtr Win(){IntPtr r=IntPtr.Zero;EnumWindows((h,l)=>{if(IsWindowV
 public static string Click(IntPtr w,string[] n){string r="";EnumChildWindows(w,(h,l)=>{string t=T(h).Replace("&","");if(IsWindowVisible(h)&&C(h).Contains("Button")&&Array.Exists(n,x=>t.StartsWith(x))){PostMessage(h,0xF5,IntPtr.Zero,IntPtr.Zero);r=t;return false;}return true;},IntPtr.Zero);return r;}
 public static void Shot(IntPtr h,string f){R r;GetWindowRect(h,out r);var b=new Bitmap(r.r-r.l,r.b-r.t);var g=Graphics.FromImage(b);var d=g.GetHdc();PrintWindow(h,d,2);g.ReleaseHdc(d);b.Save(f);}}
 '@
-$b='.'; $p=Start-Process "$b\instalador\saida\teste.exe" "/DIR=`"$b\teste\jogo`"" -PassThru
+$b=(Resolve-Path "$PSScriptRoot\..").Path; $p=Start-Process "$b\instalador\saida\teste.exe" "/DIR=`"$b\teste\jogo`"" -PassThru
 $w=[IntPtr]::Zero; for($i=0;$i -lt 40 -and $w -eq [IntPtr]::Zero;$i++){Start-Sleep -m 300;$w=[W]::Win()}
 for($n=1;$n -le 5;$n++){ Start-Sleep -m 1800; [W]::Shot($w,"$b\analise\telas\tela$n.png"); if($n -lt 5){ [W]::Click($w,@('Avan','Instalar')); if($n -eq 3){Start-Sleep 15} } }
 [W]::PostMessage($w,0x10,[IntPtr]::Zero,[IntPtr]::Zero) | Out-Null; Start-Sleep 1; "fechou: $($p.HasExited)"; if(-not $p.HasExited){$p.Id}

@@ -48,6 +48,7 @@ A tradução é **gratuita**. Se ela te ajudou e você quiser apoiar o trabalho 
 | `traducao/` | `pt.tsv` (a tradução: `id` e português, com as variantes femininas `_f`/`_F`) e `original_en_fr.tsv` (inglês e francês originais) |
 | `imagens/` | Texturas com texto: `original/` e `pt/` (PNG) |
 | `docs/` | Amostra no jogo, comparações original x tradução e o glossário de nomes |
+| `dados/` | Arquivos gerados pela tradução: telas "Carregando...", texturas do cata-vento e os patches (ida e volta) do `datapco.spk` |
 | `ferramentas/` | Scripts Python (extração e gravação dos textos `.loc`, leitura de texturas PSSG, criação das imagens, patch do `datapco.spk`, montagem e teste do instalador) |
 | `instalador/` | Script do Inno Setup, LEIAME e imagens do instalador |
 
@@ -55,12 +56,16 @@ Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
 ## Como gerar a tradução a partir do código
 
-Requer Python 3.12 com Pillow, 7-Zip e o jogo instalado com os arquivos originais (cópias em `backup/`).
+Requer Python 3.12 com Pillow e numpy, 7-Zip (em `C:\Program Files\7-Zip`, ou indique o caminho na variável `SEVENZIP`), Inno Setup 6 e o jogo instalado **sem** a tradução. Execute na pasta do repositório (no Git Bash).
 
-1. Extraia com o 7-Zip o `packs/loc_eng.spk` (textos `.loc`, UTF-16) em `extraido/loc_eng` e os diálogos do `packs/data.spk`. `python ferramentas/extrai.py` junta o inglês, o francês e a árvore das conversas em `extraido/mestre.json`.
-2. `python ferramentas/monta.py` grava a tradução (`texto/pt/*.json`, a mesma de `traducao/pt.tsv`) nos `.loc`. Depois, refaça o `loc_eng.spk` com `7z a -t7z -mx0`.
-3. `python ferramentas/splash_pt.py` e `python ferramentas/girouette.py` geram as imagens (ou use as de `imagens/pt/`). Atualize o `datapco.spk` com `7z u -mx0`.
-4. `python ferramentas/fazpatch.py backup/datapco.spk build/datapco.spk build/datapco.fpt` (e o inverso) e `python ferramentas/monta_instalador.py`. Compile `instalador/Faery_PTBR.iss` no Inno Setup 6. `ferramentas/testa.sh` testa instalar, reinstalar e desinstalar numa cópia do jogo.
+0. `python ferramentas/copia_originais.py "<pasta do jogo>"` — copia para `backup/` os 5 arquivos originais que a tradução altera (`loc_eng.spk`, `datapco.spk`, as 2 telas "Carregando..." e o `FaerySteam.exe`), conferindo o SHA-1 de cada um com o guardado em `instalador/Faery_PTBR.iss`.
+1. `python ferramentas/prepara.py` — extrai os textos originais, grava `traducao/pt.tsv` no formato das ferramentas (`texto/pt/`), copia `dados/` para `build/` e recria `build/datapco.spk` com o patch do cata-vento.
+2. `python ferramentas/monta.py` — grava a tradução nos `.loc` (em `build/loc_eng`); `bash ferramentas/empacota.sh` — refaz `build/loc_eng.spk` (7z sem compressão).
+3. `python ferramentas/monta_instalador.py` — gera `instalador/Faery_PTBR.iss`, o LEIAME e `instalador/arquivos/`. Compile o `.iss` no Inno Setup 6 (`/DTeste` gera `teste.exe`; `bash ferramentas/testa.sh` testa instalar, reinstalar e desinstalar numa cópia do jogo em `teste/jogo`).
+
+Para corrigir um texto, edite `traducao/pt.tsv` (variantes femininas terminam em `_f`) e repita os passos 1 a 3.
+
+Para refazer as imagens do zero: `python ferramentas/splash_pt.py` (telas "Carregando...") e `python ferramentas/girouette.py` (cata-vento: precisa de `extraido/mundo`, extraído do `datapco.spk`), depois `7z u -mx0` no `datapco.spk` e `python ferramentas/fazpatch.py backup/datapco.spk build/datapco.spk build/datapco.fpt` (e o inverso, para `datapco_volta.fpt`). Os resultados já prontos estão em `dados/`. Para refazer o `extraido/mestre.json` completo (com a árvore das conversas e o francês), extraia também os diálogos do `packs/data.spk` e rode `python ferramentas/extrai.py`.
 
 Para voltar ao original, desinstale ou use "Verificar integridade dos arquivos" na Steam.
 

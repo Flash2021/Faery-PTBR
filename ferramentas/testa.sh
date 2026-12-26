@@ -1,5 +1,5 @@
 # teste do instalador em CÓPIA (teste/jogo), nunca no jogo real
-cd .
+cd "$(dirname "$0")/.." || exit 1
 T=teste/jogo; D="$(cygpath -w "$PWD/$T")"
 # caminho no jogo | original | traduzido
 L="FaerySteam.exe|backup/FaerySteam.exe|build/FaerySteam.exe
